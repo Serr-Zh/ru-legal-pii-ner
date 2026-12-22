@@ -4,6 +4,8 @@ permissions:
   contents: read
 jobs:
   core:
+    env:
+      PYTHONIOENCODING: utf-8
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
